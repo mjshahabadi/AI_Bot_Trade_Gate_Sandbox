@@ -1,0 +1,1 @@
+INF-002-GATE-01-SBX synthetic harmless file. No trading logic. No secrets.
